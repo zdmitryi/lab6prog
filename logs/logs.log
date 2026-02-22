@@ -1,0 +1,6 @@
+2026-02-21 16:51:40 [main] TRACE com.example.Commands.HelpCommand - Команда help начала свою работу
+2026-02-21 16:51:40 [main] TRACE com.example.Commands.HelpCommand - Команда help закончила свою работу
+2026-02-21 16:51:42 [main] TRACE com.example.Commands.ShowCommand - Команда show начала свою работу
+2026-02-21 16:51:42 [main] TRACE com.example.Commands.ShowCommand - Команда show закончила свою работу
+2026-02-21 16:51:43 [main] TRACE com.example.Commands.ExitCommand - Команда exit начала свою работу
+2026-02-21 16:51:43 [main] TRACE com.example.Commands.ExitCommand - Команда exit закончила свою работу
